@@ -10,9 +10,9 @@ Apply the tint to the inside of the visor.
 ## Electronics
 You can go as far as you want with the electronics, you don't have to have the voice changer nor the boop. But it would be nice to have visor lights, wouldn't it?
 
-For this I would reccomend an **ESP32 **and an **8x8 Flexible WS2812B LED Matri**x (both easily and cheaply available on AliExpress).
+For this I would reccomend an **ESP32 **and an **8x8 Flexible WS2812B LED Matrix** (both easily and cheaply available on AliExpress).
 
-For a voice changer, the microphone is an **INMP441**, the audio amplifier an **MAX98357A **and a **3w speaker**.
+For a voice changer, the microphone is an **INMP441**, the audio amplifier an **MAX98357A** and a **3w speaker**.
 
 For the boop/touch capacitive sensor I used **TTP223B**. This requires some modification to work as they don't work too well through the thickness of the snoot.
 
