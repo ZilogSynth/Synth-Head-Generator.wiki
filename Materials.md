@@ -3,9 +3,9 @@ As for printing material, I have used **PLA+**. It doesn't have much shrinkage a
 With PLA+ I have printed using the Ultra Fine in Bambu Studio.
 
 ## Visor material
-I have had the most success with 0.5 PET ordered from eBay, cut to size and then applied car window tint to the visor AFTER it has been fitted to the head itself. PET is stiff enough so that it is easily bent into shape whilst not compromising the structure of the 3D print itself. It is also not too thin as so that the tint comes off.
+I have had the most success with 0.5 PET ordered from eBay, cut to size and then applied car window tint to the visor before fitting it to the head. PET is stiff enough so that it is easily bent into shape whilst not compromising the structure of the 3D print itself. It is also not too thin as so that the tint comes off.
 
-Apply the tint to the inside of the visor.
+Apply the tint to the outside of the visor.
 
 ## Electronics
 You can go as far as you want with the electronics, you don't have to have the voice changer nor the boop. But it would be nice to have visor lights, wouldn't it?
