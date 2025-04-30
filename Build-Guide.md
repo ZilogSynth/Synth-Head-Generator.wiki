@@ -36,8 +36,11 @@ Please note: This is a _guide_ only. You may need to make changes based on your 
 ## Assembly
 ### Head and Jaw
 Remove all pieces of support material and remove any stringing defects from the prints.
+
 Optionally, scuff the mating surfaces of the parts together to create a stronger bond.
+
 Practice putting the parts together before applying any glue, to get an idea of fit and finish before anything permenant is made. This is especially important with using dowels or other connectors as the fit can be tight.
+
 Using a LITTLE CA Glue, make a light bead around the part before mating them together. Do not use too much glue as it will spill out onto the surface. If you have used connectors in your print, you will find the matter of aligning the prints a lot easier.
 
 Take your time. Go slow. Allow a part to dry and really bond before moving onto the next part.
