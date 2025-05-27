@@ -46,6 +46,12 @@ Using a LITTLE CA Glue, make a light bead around the part before mating them tog
 Take your time. Go slow. Allow a part to dry and really bond before moving onto the next part.
 
 ### Visor
+Insert the clear PETG into the head and mark a straight line using a marker from the bash plate to the rear of the head on both sides.
+![](https://github.com/ZilogSynth/Synth-Head-Generator/blob/main/WikiImg/1.jpg)
+
+Next, slowly trim along this line at 5mm increments until the head fits under the bash plate and is snug with the head.
+![](https://github.com/ZilogSynth/Synth-Head-Generator/blob/main/WikiImg/2.jpg)
+
 
 ### Horn/Antenna magnet mounts
 
