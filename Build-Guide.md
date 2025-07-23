@@ -9,7 +9,7 @@ Please note: This is a _guide_ only. You may need to make changes based on your 
 * 1 Assembled Jaw (Jaw.stl)
 * 2 Horns (Head.stl)
 * 2 Sets of Magnet attachments (4 pieces) (Horn_magnet_mount.stl)
-* 10 (or more) Visor Retainer pieces (Visor_retainer.stl)
+* At least 4 Visor Retainer pieces (Visor_retainer.stl)
 * 1 Flexi Holder (Head_flexi_holder.stl)
 * 3 32mm 2 strap buckles (32mm_2_strap_buckle.stl)
 * 1 Set of Front Scales (Front_scales.stl)
@@ -52,8 +52,36 @@ Insert the clear PETG into the head and mark a straight line using a marker from
 Next, slowly trim along this line at 5mm increments until the head fits under the bash plate and is snug with the head.
 ![](https://github.com/ZilogSynth/Synth-Head-Generator/blob/main/WikiImg/2.jpg)
 
+Once you have got your clear visor, peel off one side and spray with window cleaner on that side.
+![](https://github.com/ZilogSynth/Synth-Head-Generator/blob/main/WikiImg/3.jpg)
+![](https://github.com/ZilogSynth/Synth-Head-Generator/blob/main/WikiImg/4.jpg)
+
+Peel the backing from your window tint and place it ontop of that. Be careful not to get any dust or dirt between the layers as they will be impossible to remove later.
+![](https://github.com/ZilogSynth/Synth-Head-Generator/blob/main/WikiImg/5.jpg)
+
+Squeegee the layers by using a finger or card (nothing sharp) to get rid of the majority of the bubbles and window cleaner. Then trim the visor material so it is of the same edge as the clear PETG.
+![](https://github.com/ZilogSynth/Synth-Head-Generator/blob/main/WikiImg/6.jpg)
+
+Fit the visor back into the head, with the clear PETG on the inside and the tint on the outside and secure by using the visor retainer pieces with a dab of CA glue to secure them to the head. As you can see, the outer tint is tight against the surface of the clear PETG. This means that can remove creases and air bubbles easier.
+![](https://github.com/ZilogSynth/Synth-Head-Generator/blob/main/WikiImg/7.jpg)
+![](https://github.com/ZilogSynth/Synth-Head-Generator/blob/main/WikiImg/8.jpg)
+
+Use CA glue to fit in the Flexi-holder. This piece is made so that it is able to flex against the curviture of the head. This will also hold the visor in place similar to the visor retainer pieces.
+![](https://github.com/ZilogSynth/Synth-Head-Generator/blob/main/WikiImg/9.jpg)
 
 ### Horn/Antenna magnet mounts
+
+Dab a little CA glue and push in the magnets into a magnet holder. Use a tiny bit of CA glue. The "opposing" magnet holder should be of the reverse polarity. You want them to attract, not repel!
+![](https://github.com/ZilogSynth/Synth-Head-Generator/blob/main/WikiImg/9.jpg)
+
+Align the horns up, you can use clips to hold them in place. Concentrate more on the outside than the inside to get a good looking seam.
+![](https://github.com/ZilogSynth/Synth-Head-Generator/blob/main/WikiImg/11.jpg)![](https://github.com/ZilogSynth/Synth-Head-Generator/blob/main/WikiImg/12.jpg)
+
+Put the two magnet holders together with the magnets, so they are one unit. On the mounting surface of the magnet holder, dab a blob of hot glue and place onto the head and horn so that one end is on the head, and the other is on the horn.
+![](https://github.com/ZilogSynth/Synth-Head-Generator/blob/main/WikiImg/13.jpg)
+
+Once the glue is set, you should have some magnetically attached horns.
+![](https://github.com/ZilogSynth/Synth-Head-Generator/blob/main/WikiImg/14.jpg)
 
 ### Front and Rear Scales
 
