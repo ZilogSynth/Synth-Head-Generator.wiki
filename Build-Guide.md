@@ -84,8 +84,18 @@ Once the glue is set, you should have some magnetically attached horns.
 ![](https://github.com/ZilogSynth/Synth-Head-Generator/blob/main/WikiImg/14.jpg)
 
 ### Front and Rear Scales
+Attatch a piece of velcro or dual lock to each side of the centre strap of the head. Attatch your webbing/strap materials to these parts so that they are removable. It is easier to align with it attatched to your head, but you will want to be able to remove them for transport.
+
+Do the same with a single piece from the centre of the jaw opening.
+
+Hot glue your scales to the straps so that it forms scales. Repeat the same with the jaw with the single piece.
+
 
 ### Jaw and Head Elastic
+Attatch elastic through one of the pre-cut cutouts on the left/right and glue it to itself so that it looped around itself. Then pass the elastic strap through the centre elastic holder and a 2 strap buckle. Pass the elastic around the opposite cutout and back through the 2 strap buckle.
 
+Repeat the same with the jaw, but no centre elastic holder (of course).
+
+Attatch elastic to the top cutout, looping through and attatching it to itself and then return back using the centre elastic holder.
 ### And finally...
 Get the fit comfortable on your head by adjusting the straps. Then, glue in your piece of Foam to the Flexi holder so that your forehead is pressed gently against it, holding the head in the correct position. It may help if you take the jaw off and wear the upper part only and using a marker, make a mark on the flex holder where your head is most comfortable.
